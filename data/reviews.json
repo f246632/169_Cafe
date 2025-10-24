@@ -1,0 +1,29 @@
+{
+  "cafe_name": "Kaffee 9",
+  "google_rating": "4.5/5",
+  "total_reviews": "50+",
+  "tripadvisor_rating": "4.5/5",
+  "reviews": [
+    {
+      "author": "Coffee Enthusiast",
+      "rating": 5,
+      "text": "Really serious and professional about coffee. The staff is very friendly and the atmosphere is perfect for a morning coffee or afternoon break.",
+      "date": "2024",
+      "source": "Google"
+    },
+    {
+      "author": "Berlin Local",
+      "rating": 5,
+      "text": "Best specialty coffee in Kreuzberg! Located right at Markthalle 9 entrance. Their flat white is exceptional and the banana walnut cake is a must-try.",
+      "date": "2024",
+      "source": "European Coffee Trip"
+    },
+    {
+      "author": "Traveler Review",
+      "rating": 4,
+      "text": "Great coffee with a slightly darker roast. Reasonable prices and the location at Markthalle 9 makes it perfect for combining with food market visits.",
+      "date": "2024",
+      "source": "Reviews"
+    }
+  ]
+}

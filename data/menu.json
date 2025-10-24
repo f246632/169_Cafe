@@ -1,0 +1,86 @@
+{
+  "cafe_name": "Kaffee 9",
+  "specialty": "Specialty Coffee Roastery & Café",
+  "menu_categories": [
+    {
+      "category": "Coffee",
+      "items": [
+        {
+          "name": "Espresso",
+          "description": "Single origin specialty espresso",
+          "options": ["Regular", "Decaf"]
+        },
+        {
+          "name": "Flat White",
+          "description": "Signature smooth and creamy",
+          "popular": true
+        },
+        {
+          "name": "Filter Coffee",
+          "description": "Rotating single origins",
+          "options": ["Regular", "Decaf"]
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Classic Italian style"
+        },
+        {
+          "name": "Latte",
+          "description": "With plant-based milk options available"
+        }
+      ]
+    },
+    {
+      "category": "Food",
+      "items": [
+        {
+          "name": "Breakfast",
+          "description": "Muesli, panini, and fresh croissants"
+        },
+        {
+          "name": "Sandwiches",
+          "description": "Fresh daily selection"
+        },
+        {
+          "name": "Banana Walnut Cake",
+          "description": "House specialty",
+          "popular": true
+        },
+        {
+          "name": "Carrot Cake",
+          "description": "Moist and flavorful"
+        },
+        {
+          "name": "Apple Pastry",
+          "description": "Seasonal favorite"
+        }
+      ]
+    },
+    {
+      "category": "Special Offerings",
+      "items": [
+        {
+          "name": "Coffee Beans",
+          "description": "Freshly roasted specialty coffee beans from our roastery"
+        },
+        {
+          "name": "Coffee Workshops",
+          "description": "Educational events and tastings"
+        },
+        {
+          "name": "Vegan Options",
+          "description": "Plant-based milk and food alternatives"
+        }
+      ]
+    }
+  ],
+  "amenities": [
+    "Free Wi-Fi",
+    "Outdoor Seating",
+    "Dog Friendly",
+    "Child Friendly",
+    "Credit Cards Accepted",
+    "Vegan Options",
+    "On-site Roastery"
+  ]
+}
